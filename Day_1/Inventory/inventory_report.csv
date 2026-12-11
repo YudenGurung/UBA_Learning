@@ -1,0 +1,5 @@
+product,price,quantity,status
+flour,200,20,OK
+oil,300,10,OK
+turmeric,100,6,LOW STOCK
+chilly,50,8,LOW STOCK
