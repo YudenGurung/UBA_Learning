@@ -1,0 +1,14 @@
+ASIA COUNTRY ANALYSIS REPORT
+TOP 5 MOST POPULATED COUNTRIES
+India - Population: 1429404000
+China - Population: 1404890000
+Indonesia - Population: 290125073
+Pakistan - Population: 241499431
+Bangladesh - Population: 169828911
+
+TOP 5 HIGHEST POPULATION DENSITY
+Macau - Density: 22933.33 people/km2
+Singapore - Density: 8744.37 people/km2
+Hong Kong - Density: 6791.76 people/km2
+Bahrain - Density: 2095.76 people/km2
+Maldives - Density: 1717.11 people/km2
