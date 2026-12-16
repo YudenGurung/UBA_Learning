@@ -1,0 +1,23 @@
+WEATHER SUMMARY
+
+1. Highest average max temperature: Biratnagar (21.04 C)
+
+2. Hottest day: Biratnagar on 2026-12-21 (22.6 C)
+
+3. Days with difference greater than 10 C:
+   Kathmandu 2026-12-17: 11.7 C
+   Kathmandu 2026-12-18: 11.8 C
+   Kathmandu 2026-12-19: 11.8 C
+   Kathmandu 2026-12-20: 11.8 C
+   Kathmandu 2026-12-21: 12.3 C
+   Kathmandu 2026-12-22: 10.1 C
+   Pokhara 2026-12-17: 10.9 C
+   Pokhara 2026-12-20: 10.2 C
+   Pokhara 2026-12-21: 10.8 C
+   Biratnagar 2026-12-16: 10.3 C
+   Biratnagar 2026-12-17: 11.1 C
+   Biratnagar 2026-12-18: 11.0 C
+   Biratnagar 2026-12-19: 10.8 C
+   Biratnagar 2026-12-20: 11.7 C
+   Biratnagar 2026-12-21: 12.1 C
+   Biratnagar 2026-12-22: 11.7 C
