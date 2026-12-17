@@ -1,6 +1,6 @@
+
 import requests
 import mysql.connector
-
 cities = {
     "Kathmandu": (27.72, 85.32),
     "Pokhara": (28.21, 83.99),
@@ -14,7 +14,6 @@ try:
     cursor.execute("USE weather")
     cursor.execute("DROP TABLE IF EXISTS forecasts")
     cursor.execute("""CREATE TABLE forecasts (id INT AUTO_INCREMENT PRIMARY KEY, city VARCHAR(50), date DATE,max_temp DECIMAL(4,1), min_temp DECIMAL(4,1), humidity INT)""")
-
     for city, (lat, lon) in cities.items():
         url = (f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
                "&daily=temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean"

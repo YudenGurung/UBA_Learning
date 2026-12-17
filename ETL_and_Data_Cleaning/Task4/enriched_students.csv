@@ -1,0 +1,17 @@
+name,age,score,gender,grade,passed,score_category,rank
+Diana Prince,22,91.0,Female,A,True,High,1
+Alice Smith,20,85.0,Female,A,True,High,2
+Karen White,24,82.0,Female,A,True,High,3
+Frank Miller,20,78.0,Male,B,True,Medium,4
+Mia Davis,22,76.0,Female,B,True,Medium,5
+Grace Lee,23,72.0,Female,B,True,Medium,6
+Henry Adams,21,72.0,Male,B,True,Medium,6
+Bob Jones,21,72.0,Male,B,True,Medium,6
+Olivia Martin,21,72.0,Female,B,True,Medium,6
+Liam Scott,20,72.0,Male,B,True,Medium,6
+Peter Parker,20,70.0,Male,B,True,Medium,11
+Jack Ryan,20,67.0,Male,C,True,Medium,12
+Ethan Hunt,20,63.0,Male,C,True,Medium,13
+Noah Wilson,18,59.0,Male,D,True,Medium,14
+Ivy Chen,19,54.0,Female,D,True,Medium,15
+Charlie Brown,19,45.0,Male,F,False,Low,16

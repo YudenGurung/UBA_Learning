@@ -3,13 +3,11 @@ import json
 import sqlite3
 import requests
 
-
 def fetch_data():
     url = "https://earthquake.usgs.gov/fdsnws/event/1/query"
     response = requests.get(url, params={"format": "geojson", "minmagnitude": 4.5}, timeout=30)
     response.raise_for_status()
     return response.json()["features"]
-
 
 def store_data(conn, quakes):
     conn.execute("DROP TABLE IF EXISTS quakes")
