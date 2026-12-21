@@ -1,0 +1,16 @@
+WEEK 5 - TASK 04: FULL EDA REPORT
+
+Number of book records after cleaning: 100
+Number of columns: 6
+
+OBSERVATIONS (review the generated values and charts before submission):
+1. The retrieved dataset contains 100 book records after removing missing titles and duplicate titles.
+2. The publication-year field has 0 missing values.
+3. The average-rating field has 0 missing values.
+4. The ratings-count field has 0 missing values.
+5. The pages field has 0 missing values.
+6. Use the publication-year histogram to describe whether publication dates cluster in particular periods.
+7. Use the ratings box plot to identify the median, spread and possible outliers.
+8. Use the author bar chart to identify authors appearing most often in the retrieved results.
+9. Use the scatter plot to discuss whether books with more ratings tend to have higher or lower average ratings.
+10. Use the correlation heatmap to identify the strongest numeric relationship; correlation does not prove causation.
