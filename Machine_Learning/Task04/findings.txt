@@ -1,0 +1,72 @@
+
+END-TO-END MACHINE LEARNING REPORT
+==================================
+
+1. DATASET SUMMARY
+
+Dataset: House Prices
+
+Total Records: 500
+
+Total Features: 4
+
+Target Variable: price
+
+Features:
+- sqft
+- bedrooms
+- age
+- bathrooms
+
+The dataset was selected because it contains
+numerical features suitable for Linear Regression.
+
+
+2. MODEL CHOICE
+
+Model: Linear Regression
+
+Linear Regression was selected because the
+objective is to predict a continuous numerical
+value, which is house price.
+
+
+3. MODEL EVALUATION
+
+Mean Squared Error: 495453664.01
+
+R2 Score: 0.9788
+
+
+4. THREE OBSERVATIONS
+
+1. Square footage is expected to have a positive
+   relationship with house prices.
+
+2. House age is expected to have a negative
+   relationship with house prices.
+
+3. The R2 score indicates how much variation in
+   house prices is explained by the model.
+
+
+5. DATA LEAKAGE RISK
+
+A potential data leakage risk occurs when the
+scaler is fitted using the entire dataset before
+splitting it into training and testing sets.
+
+This allows information from the testing data
+to influence the scaling process.
+
+To prevent this, the dataset was split first.
+The scaler was fitted only on training data and
+then used to transform testing data.
+
+
+6. WHAT WOULD I DO DIFFERENTLY WITH MORE TIME?
+
+I would collect a larger real-world house price
+dataset, explore additional features such as
+location and property condition, and compare
+multiple regression algorithms.
